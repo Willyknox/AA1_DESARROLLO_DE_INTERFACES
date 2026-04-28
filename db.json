@@ -1,0 +1,260 @@
+{
+  "brands": [
+    {
+      "id": "1",
+      "name": "Trek"
+    },
+    {
+      "id": "2",
+      "name": "Specialized"
+    },
+    {
+      "id": "3",
+      "name": "Giant"
+    },
+    {
+      "id": "4",
+      "name": "Canyon"
+    },
+    {
+      "id": "5",
+      "name": "Scott"
+    }
+  ],
+  "bikes": [
+    {
+      "id": "1",
+      "model": "Domane SL 5",
+      "brandId": "1",
+      "brand": "Trek",
+      "price": 3299,
+      "type": "road",
+      "wheelSize": 28,
+      "ebike": false,
+      "year": 2025,
+      "description": "Bicicleta de carretera con cuadro de carbono OCLV, ideal para largas distancias y m\u00e1xima comodidad en rutas pavimentadas.",
+      "image": "/images/road.png"
+    },
+    {
+      "id": "2",
+      "model": "Tarmac SL8",
+      "brandId": "2",
+      "brand": "Specialized",
+      "price": 6500,
+      "type": "road",
+      "wheelSize": 28,
+      "ebike": false,
+      "year": 2025,
+      "description": "La bicicleta de carretera m\u00e1s r\u00e1pida que jam\u00e1s hayamos creado. Aerodin\u00e1mica excepcional y peso m\u00ednimo.",
+      "image": "/images/road.png"
+    },
+    {
+      "id": "3",
+      "model": "Trance X Advanced",
+      "brandId": "3",
+      "brand": "Giant",
+      "price": 4999,
+      "type": "mountain",
+      "wheelSize": 29,
+      "ebike": false,
+      "year": 2024,
+      "description": "Doble suspensi\u00f3n preparada para los senderos m\u00e1s t\u00e9cnicos con un cuadro de carbono Advanced-grade.",
+      "image": "/images/mountain.png"
+    },
+    {
+      "id": "4",
+      "model": "Spectral:ON CF 8",
+      "brandId": "4",
+      "brand": "Canyon",
+      "price": 5999,
+      "type": "mountain",
+      "wheelSize": 29,
+      "ebike": true,
+      "year": 2024,
+      "description": "La e-MTB definitiva. Motor potente, bater\u00eda de gran capacidad y cuadro de carbono para m\u00e1xima diversi\u00f3n.",
+      "image": "/images/mountain.png"
+    },
+    {
+      "id": "5",
+      "model": "Spark RC World Cup",
+      "brandId": "5",
+      "brand": "Scott",
+      "price": 7999,
+      "type": "mountain",
+      "wheelSize": 29,
+      "ebike": false,
+      "year": 2025,
+      "description": "Una aut\u00e9ntica m\u00e1quina de XC. Suspensi\u00f3n integrada y el cuadro de carbono m\u00e1s ligero de su clase.",
+      "image": "/images/mountain.png"
+    },
+    {
+      "id": "6",
+      "model": "Turbo Vado 4.0",
+      "brandId": "2",
+      "brand": "Specialized",
+      "price": 4000,
+      "type": "city",
+      "wheelSize": 28,
+      "ebike": true,
+      "year": 2024,
+      "description": "Bicicleta el\u00e9ctrica de ciudad para desplazamientos diarios. R\u00e1pida, suave y f\u00e1cil de usar.",
+      "image": "/images/city.png"
+    },
+    {
+      "id": "7",
+      "model": "Grizl CF SL 7",
+      "brandId": "4",
+      "brand": "Canyon",
+      "price": 2499,
+      "type": "gravel",
+      "wheelSize": 28,
+      "ebike": false,
+      "year": 2024,
+      "description": "Tu compa\u00f1era perfecta para la aventura gravel. R\u00e1pida en asfalto, capaz en caminos de tierra.",
+      "image": "/images/gravel.png"
+    },
+    {
+      "id": "8",
+      "model": "FX Sport 4",
+      "brandId": "1",
+      "brand": "Trek",
+      "price": 1799,
+      "type": "fitness",
+      "wheelSize": 28,
+      "ebike": false,
+      "year": 2025,
+      "description": "Bicicleta de fitness de carbono ligera y r\u00e1pida, ideal para mantenerse en forma de manera divertida.",
+      "image": "/images/city.png"
+    },
+    {
+      "id": "9",
+      "model": "\u00c9monda SLR 7",
+      "brandId": "1",
+      "brand": "Trek",
+      "price": 8499,
+      "type": "road",
+      "wheelSize": 28,
+      "ebike": false,
+      "year": 2025,
+      "description": "El cuadro de carretera escaladora m\u00e1s ligero del mundo. Dise\u00f1ada para dominar en cualquier ascenso.",
+      "image": "/images/road.png"
+    },
+    {
+      "id": "10",
+      "model": "Stumpjumper EVO",
+      "brandId": "2",
+      "brand": "Specialized",
+      "price": 5499,
+      "type": "mountain",
+      "wheelSize": 29,
+      "ebike": false,
+      "year": 2024,
+      "description": "Preparada para el enduro m\u00e1s agresivo. Geometr\u00eda ajustable y suspensi\u00f3n de largo recorrido.",
+      "image": "/images/mountain.png"
+    },
+    {
+      "id": "11",
+      "model": "Defy Advanced 1",
+      "brandId": "3",
+      "brand": "Giant",
+      "price": 2899,
+      "type": "road",
+      "wheelSize": 28,
+      "ebike": false,
+      "year": 2024,
+      "description": "Rendimiento de carbono a un precio accesible. La compa\u00f1era perfecta para tu primer gran fondo.",
+      "image": "/images/road.png"
+    },
+    {
+      "id": "12",
+      "model": "Endurace CF 7",
+      "brandId": "4",
+      "brand": "Canyon",
+      "price": 1999,
+      "type": "road",
+      "wheelSize": 28,
+      "ebike": false,
+      "year": 2025,
+      "description": "Carbono de alta calidad, ergonom\u00eda de carretera y un precio imbatible. Relaci\u00f3n calidad-precio excepcional.",
+      "image": "/images/road.png"
+    },
+    {
+      "id": "13",
+      "model": "Genius 920",
+      "brandId": "5",
+      "brand": "Scott",
+      "price": 3999,
+      "type": "mountain",
+      "wheelSize": 29,
+      "ebike": false,
+      "year": 2024,
+      "description": "Trail bike vers\u00e1til con el sistema TwinLoc que cambia la geometr\u00eda sobre la marcha.",
+      "image": "/images/mountain.png"
+    },
+    {
+      "id": "14",
+      "model": "Turbo Creo 2",
+      "brandId": "2",
+      "brand": "Specialized",
+      "price": 7500,
+      "type": "road",
+      "wheelSize": 28,
+      "ebike": true,
+      "year": 2025,
+      "description": "E-bike de carretera ultraligera. Motor silencioso y asistencia natural que no se nota hasta que la necesitas.",
+      "image": "/images/road.png"
+    },
+    {
+      "id": "15",
+      "model": "Revolt Advanced 2",
+      "brandId": "3",
+      "brand": "Giant",
+      "price": 2199,
+      "type": "gravel",
+      "wheelSize": 28,
+      "ebike": false,
+      "year": 2024,
+      "description": "Gravel todoterreno con cuadro de carbono y geometr\u00eda equilibrada para cualquier aventura.",
+      "image": "/images/gravel.png"
+    },
+    {
+      "id": "16",
+      "model": "Pathlite:ON 5",
+      "brandId": "4",
+      "brand": "Canyon",
+      "price": 3299,
+      "type": "city",
+      "wheelSize": 28,
+      "ebike": true,
+      "year": 2024,
+      "description": "E-bike urbana con portaequipajes, guardabarros y luces integradas. Lista para la ciudad desde el primer d\u00eda.",
+      "image": "/images/city.png"
+    },
+    {
+      "id": "17",
+      "model": "Addict RC 30",
+      "brandId": "5",
+      "brand": "Scott",
+      "price": 4799,
+      "type": "road",
+      "wheelSize": 28,
+      "ebike": false,
+      "year": 2025,
+      "description": "Cuadro aerodin\u00e1mico ultraligero con integraci\u00f3n total de cables. La bici de los profesionales.",
+      "image": "/images/road.png"
+    },
+    {
+      "id": "18",
+      "model": "Powerfly FS 5",
+      "brandId": "1",
+      "brand": "Trek",
+      "price": 4499,
+      "type": "mountain",
+      "wheelSize": 29,
+      "ebike": true,
+      "year": 2025,
+      "description": "E-MTB de doble suspensi\u00f3n con motor Bosch. Sube m\u00e1s, rueda m\u00e1s lejos, divi\u00e9rtete m\u00e1s.",
+      "image": "/images/mountain.png"
+    }
+  ]
+}
