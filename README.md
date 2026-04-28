@@ -39,7 +39,7 @@ db.json         # Datos simulados del backend
 npm install
 
 # Iniciar json-server (backend simulado en puerto 3001)
-npm run server
+npm run api
 
 # En otra terminal, arrancar el frontend (puerto 5173)
 npm run dev
