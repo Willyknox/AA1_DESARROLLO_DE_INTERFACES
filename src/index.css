@@ -1,0 +1,6 @@
+/* Reset mínimo — Bootstrap se encarga del resto */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
