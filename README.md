@@ -1,16 +1,50 @@
-# React + Vite
+# BikeShop Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Proyecto académico de la asignatura **Desarrollo de Interfaces** (2º DAM).
 
-Currently, two official plugins are available:
+Catálogo interactivo de bicicletas desarrollado como Single Page Application (SPA) con React y Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funcionalidades
 
-## React Compiler
+- Listado completo de bicicletas con tarjetas visuales
+- Búsqueda en tiempo real por modelo o marca
+- Filtrado por tipo de bicicleta
+- Ordenación por precio (ascendente / descendente)
+- Página de detalle con información completa de cada bicicleta
+- Diseño responsive para móvil, tablet y escritorio
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack tecnológico
 
-## Expanding the ESLint configuration
+- **React 19** con Vite
+- **React Router DOM 7** para navegación SPA
+- **Bootstrap 5.3** para estilos y componentes
+- **Google Fonts (Inter)** para tipografía
+- **json-server** como API REST simulada para desarrollo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Estructura del proyecto
+
+```
+src/
+  components/   # Componentes reutilizables
+  pages/        # Vistas principales de la aplicación
+  services/     # Acceso a la API
+public/images/  # Imágenes de las bicicletas
+db.json         # Datos simulados del backend
+```
+
+## Arranque
+
+```bash
+# Instalar dependencias
+npm install
+
+# Iniciar json-server (backend simulado en puerto 3001)
+npm run api
+
+# En otra terminal, arrancar el frontend (puerto 5173)
+npm run dev
+```
+
+## Autor
+
+Guillermo Labara — Desarrollo de Interfaces, 2º DAM
